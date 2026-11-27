@@ -1,0 +1,51 @@
+{
+  "status": "RETRIEVAL_VERIFIED",
+  "total_test_cases": 4,
+  "top_k_chunks_retrieved_per_query": 5,
+  "test_cases": [
+    {
+      "question": "What are John Doe's primary technical skills and backend technologies?",
+      "retrieved_chunk_count": 5,
+      "candidate_metadata_detected": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "question": "What is Jane Smith's role and what has she built with LangGraph and RAG?",
+      "retrieved_chunk_count": 5,
+      "candidate_metadata_detected": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "question": "Compare the educational backgrounds of John Doe and Jane Smith.",
+      "retrieved_chunk_count": 5,
+      "candidate_metadata_detected": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "question": "Compare the architectural focus of John Doe versus Jane Smith.",
+      "retrieved_chunk_count": 5,
+      "candidate_metadata_detected": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ]
+}
