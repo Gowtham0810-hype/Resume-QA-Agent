@@ -1,4 +1,4 @@
-# LangGraph RAG Chat & Resume Analysis System
+# Resume Q-A Agent
 
 A Retrieval-Augmented Generation (RAG) system built with **LangGraph**, **ChromaDB**, and **Sentence Transformers (MiniLM)** that supports single or multiple PDF uploads (such as resumes) with conversational memory and an automated **RAGAS** evaluation test suite.
 
