@@ -1,6 +1,6 @@
-# Minimal LangGraph RAG Chat & Resume Analysis System
+# LangGraph RAG Chat & Resume Analysis System
 
-A minimal, production-grade Retrieval-Augmented Generation (RAG) system built with **LangGraph**, **ChromaDB**, and **Sentence Transformers (MiniLM)** that supports single or multiple PDF uploads (such as resumes) with conversational memory and an automated **RAGAS** evaluation test suite.
+A Retrieval-Augmented Generation (RAG) system built with **LangGraph**, **ChromaDB**, and **Sentence Transformers (MiniLM)** that supports single or multiple PDF uploads (such as resumes) with conversational memory and an automated **RAGAS** evaluation test suite.
 
 ---
 
